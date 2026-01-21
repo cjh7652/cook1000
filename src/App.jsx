@@ -1,0 +1,54 @@
+import { useState, createContext, useEffect } from 'react'
+import {Routes, Route} from 'react-router-dom'
+import Header from './components/Header'
+import Home from './pages/Home'
+import Recommend from './pages/Recommend'
+import Classification from './pages/Classification'
+import Ranking from './pages/Ranking'
+import Magazine from './pages/Magazine'
+import Nav from './components/Nav'
+import axios from 'axios'
+import './App.css'
+
+const DataContext=createContext();
+
+function App() {
+  const API_KEY=import.meta.env.VITE_API_KEY;
+  const [isloading, setIsLoading] = useState(true);
+  const [data, setData]=useState([])
+
+
+  const getDB=async () => {
+    try{
+      const {data} = await axios.get(`https://openapi.foodsafetykorea.go.kr/api/d1d505e5857e48eb9a21/COOKRCP01/json/1/20`);
+      setData(data.COOKRCP01.row)
+      console.log(data)
+    }catch(error){
+      console.error('데이터 실패',error)
+    }
+  }
+
+  useEffect(()=>{
+    getDB();
+    setIsLoading(false)
+  }, [])
+
+  return (
+    <div>
+        <DataContext.Provider value={{data, isloading}}>
+          <Header />
+          <Nav />
+          <Routes>
+              <Route path="/" element={<Home />} />
+              <Route path="/recommend" element={<Recommend />} />
+              <Route path="/classification" element={<Classification />} />
+              <Route path="/ranking" element={<Ranking />} />
+              <Route path="/magazine" element={<Magazine />} />
+          </Routes>
+        </DataContext.Provider>
+    </div>
+  )
+}
+
+export default App
+export {DataContext}
