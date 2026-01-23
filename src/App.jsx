@@ -6,6 +6,7 @@ import Recommend from './pages/Recommend'
 import Classification from './pages/Classification'
 import Ranking from './pages/Ranking'
 import Magazine from './pages/Magazine'
+import RecommendD from './pages/RecommendD'
 import Nav from './components/Nav'
 import axios from 'axios'
 import './App.css'
@@ -20,9 +21,9 @@ function App() {
 
   const getDB=async () => {
     try{
-      const {data} = await axios.get(`https://openapi.foodsafetykorea.go.kr/api/d1d505e5857e48eb9a21/COOKRCP01/json/1/20`);
+      const {data} = await axios.get(`https://openapi.foodsafetykorea.go.kr/api/d1d505e5857e48eb9a21/COOKRCP01/json/1/50`);
       setData(data.COOKRCP01.row)
-      console.log(data)
+      console.log(data);
     }catch(error){
       console.error('데이터 실패',error)
     }
@@ -41,7 +42,9 @@ function App() {
           <Routes>
               <Route path="/" element={<Home />} />
               <Route path="/recommend" element={<Recommend />} />
+              <Route path="/recommend/:id" element={<RecommendD />} />
               <Route path="/classification" element={<Classification />} />
+              <Route path="/classification/:id" element={<Classification />} />
               <Route path="/ranking" element={<Ranking />} />
               <Route path="/magazine" element={<Magazine />} />
           </Routes>

@@ -1,0 +1,123 @@
+.recommend{
+    width: 100%;
+    padding: 20px;
+    max-width: 1440px;
+    margin: 0 auto 100px auto;
+
+}
+.title{
+    margin-top: 50px;
+    margin-bottom: 30px;
+}
+.lists{
+    position: relative;
+}
+.listSwiper{}
+.list img{width: 100%}
+.swiperPrevBtn{
+    position: absolute;
+    z-index: 10;
+    top: 50%;
+    transform: translateY(-50%);
+    left:-30px;
+    font-size: 24px;
+}
+.swiperNextBtn{
+    position: absolute;
+    z-index: 10;
+    top: 50%;
+    transform: translateY(-50%);
+    right: -30px;
+    font-size: 24px;
+}
+.hashTag{
+    margin-bottom:10px;
+    color: #696969;
+}
+.btn{
+    width: 100%;
+    padding: 10px;
+    border:1px solid #05197a;
+    color: #333;
+    margin-top: 20px;
+    background: #fff;
+     font-weight: bold;
+}
+.btn:hover{
+    color: #05197a;
+}
+
+.detail{
+    margin:30px auto;
+    width: 100%;
+    max-width: 1440px;
+    padding: 50px;
+    background: #fff;
+    box-shadow: 10px 10px 20px #333;
+}
+.name{
+    font-size: 18px; font-weight: bold; 
+    margin-top: 50px;
+    /* background: #05197a; */
+    /* color: #fff; */
+    padding: 10px 20px;
+    border-bottom: 5px double #ddd;
+}
+.detail>img{
+    width: 60%;
+    display:block;
+   margin: 0 auto;
+
+}
+.descTxt{
+    display: block;
+    margin-bottom: 20px;
+}
+.descList img{
+    width: 50%;
+    display: block;
+    margin-bottom: 30px;
+    padding: 20px;
+    box-shadow: 0 0 20px #333;
+}
+.tipanddtls{
+    margin-top: 20px;
+}
+.tipanddtls>span{
+    color: #2808de;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    display: inline-block;
+}
+.tipanddtls>p{
+    font-size: 14px;
+    margin-top: 10px;
+}
+.recipeInfo2 h2{
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+.table{
+    display: flex;
+    flex-direction: column;
+    color: #666;
+    justify-content: center;
+}
+.table .row{
+    display: flex;
+    align-items: flex-start;
+    gap:1rem;
+    flex-direction: row;
+    height: 2rem;
+}
+.table .row .col{
+    width: 5rem;
+    display: inline-block;
+    text-align: justify;
+    max-width: 20rem;
+    min-width: 10%;
+}
+.txt{margin-bottom: 10px;}
+.source-tit{}
+.source-con{}
