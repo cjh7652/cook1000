@@ -1,6 +1,8 @@
 import React, {useContext, useState} from 'react';
 import { Swiper, SwiperSlide } from 'swiper/react';
 import {DataContext} from './../App';
+import Classification from './Classification';
+import Recommend from './Recommend';
 
 import { IoIosArrowBack } from "react-icons/io";
 import { IoIosArrowForward } from "react-icons/io";
@@ -50,34 +52,11 @@ const Home = () => {
                 </Swiper>
             </div>
             <div className="recommend">
-                <h2 className='title'>추천 레시피</h2>
-                <div className="lists">
-                    <Swiper
-                        slidesPerView={4}
-                        spaceBetween={20}
-                        modules={[Navigation]}
-                        onSwiper={(swiper) => setSwiper(swiper)}
-                        className="listSwiper"
-                    >
-                      {
-                        data.slice(0,10).map((item) => (
-                              <SwiperSlide  key={item.RCP_SEQ} className='list'>
-                                     <img src={item.ATT_FILE_NO_MAIN} alt={item.HASH_TAG} />
-                                     <div className="hashTag">{item.HASH_TAG ? `# ${item.HASH_TAG}` : `# ${item.RCP_NM}`}</div>
-                                     <div className="name">{item.RCP_NM}</div>
-                                     <Link to={`/recommend/${item.RCP_SEQ}`}><div className='btn'>레시피보기</div></Link>
-                              </SwiperSlide>
-                        ))
-                      }
-                    </Swiper>
-                    <div className="swiperBtn">
-                        <div className="swiperPrevBtn"  onClick={()=>{swiper?.slidePrev()}}><IoIosArrowBack /></div>
-                        <div className="swiperNextBtn" onClick={()=>{swiper?.slideNext()}}><IoIosArrowForward /></div>
-                    </div>
-                </div>
+               <Recommend />
             </div>
             <div className="classification">
-                <h2>분류</h2>
+                <Classification />
+                <h2>랭킹</h2>
             </div>
         </>
     );

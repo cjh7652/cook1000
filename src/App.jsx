@@ -7,6 +7,7 @@ import Classification from './pages/Classification'
 import Ranking from './pages/Ranking'
 import Magazine from './pages/Magazine'
 import RecommendD from './pages/RecommendD'
+import ClassificationD from './pages/ClassificationD'
 import Nav from './components/Nav'
 import axios from 'axios'
 import './App.css'
@@ -44,7 +45,7 @@ function App() {
               <Route path="/recommend" element={<Recommend />} />
               <Route path="/recommend/:id" element={<RecommendD />} />
               <Route path="/classification" element={<Classification />} />
-              <Route path="/classification/:id" element={<Classification />} />
+              <Route path="/classification/:id" element={<ClassificationD />} />
               <Route path="/ranking" element={<Ranking />} />
               <Route path="/magazine" element={<Magazine />} />
           </Routes>

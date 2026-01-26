@@ -1,0 +1,59 @@
+.classification{
+    width: 100%;
+    max-width: 1440px;
+    margin: 50px auto;
+
+    .listTab{
+        display: flex;
+        justify-content: center;
+        margin-bottom: 30px;
+        border-top: 5px double #ccc;
+        border-bottom: 5px double #ccc;
+        button{
+            padding: 10px 20px;
+            border: none;
+            background: none;
+            font-size: 20px;
+            font-weight: bold;
+            &.active{
+                color: #1907db;
+            }
+        }
+    }
+
+
+
+
+
+    .list{
+       display: flex;
+       flex-wrap: wrap;
+       justify-content: flex-start;
+       gap:18px;
+        >div{
+             width: 24%;
+            >a{
+                .item-img{}
+                .list-text-wrap{
+                    .list-title{}
+                    .list-content{}
+                }
+            }
+        }
+    }
+    .moreBtnWrap{
+        margin-top: 30px;
+        display: flex;
+        justify-content: center;
+        .moreBtn{
+            padding: 10px 30px;
+            border: 1px solid #1907db;
+            background: none;
+            color: #340ef0;
+            &:hover{
+                background: #1907db;
+                color: #fff;
+            }
+        }
+    }
+}
