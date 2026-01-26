@@ -9,6 +9,7 @@ import Magazine from './pages/Magazine'
 import RecommendD from './pages/RecommendD'
 import ClassificationD from './pages/ClassificationD'
 import Nav from './components/Nav'
+import Footer from './components/Footer'
 import axios from 'axios'
 import './App.css'
 
@@ -49,6 +50,7 @@ function App() {
               <Route path="/ranking" element={<Ranking />} />
               <Route path="/magazine" element={<Magazine />} />
           </Routes>
+          <Footer />
         </DataContext.Provider>
     </div>
   )

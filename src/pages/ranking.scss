@@ -1,0 +1,77 @@
+
+.rank{
+    width: 100%;
+    max-width: 1440px;
+    margin: 50px auto;
+    padding: 0 20px;
+    h2{
+        margin-bottom: 30px;
+
+    }
+    .rankignList{
+        display: flex;
+        gap:12px;
+        padding: 12px;
+        border-radius: 16px;
+        background: #fff;
+        box-shadow: 0 4px 10px #555;
+        justify-content: space-between;
+        li{
+           
+            .rankInfo{
+                >span{display: block;}
+                .rankNum{
+                    font-size: 20px;
+                    font-weight: bold;
+                }
+                .rankName{
+                    padding: 10px 0;
+                    text-indent: 20px;
+                    font-weight: bold;
+                }
+                .rankCount{
+                    margin-bottom: 20px;
+                }
+            }
+            img{}
+        }
+    }
+    @media  screen and (max-width: 1440px) {
+         .rankignList{
+
+     
+            border-radius:0;
+            background: #fff;
+            box-shadow: none;
+            justify-content: space-between;
+            flex-direction: column;
+            
+            li{
+                display: flex;
+                margin-bottom: 20px;
+                background: #fff;
+                border-radius: 16px;
+                padding: 30px;
+                box-shadow: 0 4px 20px #555;
+            
+                .rankInfo{
+                    width: 200px;
+                    >span{display: inline-block;}
+                    .rankNum{
+                        font-size: 20px;
+                        font-weight: bold;
+                    }
+                    .rankName{
+                        padding: 10px 0;
+                        text-indent: 20px;
+                        font-weight: bold;
+                    }
+                    .rankCount{
+                        margin-bottom: 20px;
+                    }
+                }
+                img{}
+            }
+        }
+    }
+}

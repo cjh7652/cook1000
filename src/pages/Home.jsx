@@ -3,6 +3,7 @@ import { Swiper, SwiperSlide } from 'swiper/react';
 import {DataContext} from './../App';
 import Classification from './Classification';
 import Recommend from './Recommend';
+import Ranking from './Ranking';
 
 import { IoIosArrowBack } from "react-icons/io";
 import { IoIosArrowForward } from "react-icons/io";
@@ -56,7 +57,9 @@ const Home = () => {
             </div>
             <div className="classification">
                 <Classification />
-                <h2>랭킹</h2>
+            </div>
+            <div className="ranking">
+                <Ranking />
             </div>
         </>
     );

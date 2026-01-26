@@ -3,6 +3,9 @@
     padding: 20px;
     max-width: 1440px;
     margin: 0 auto 100px auto;
+    @media screen and (max-width: 1440px) {
+        padding: 20px 70px;
+    }
 
 }
 .title{
@@ -12,7 +15,6 @@
 .lists{
     position: relative;
 }
-.listSwiper{}
 .list img{width: 100%}
 .swiperPrevBtn{
     position: absolute;

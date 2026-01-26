@@ -34,9 +34,23 @@ const Home = () => {
                 <h2 className='title'>추천 레시피</h2>
                 <div className="lists">
                     <Swiper
-                        slidesPerView={4}
+                        slidesPerView={1}
                         spaceBetween={20}
                         modules={[Navigation]}
+
+                        breakpoints={{
+                                    
+                            768:{
+                            slidesPerView:2             
+                            },
+                            1024:{
+                            slidesPerView:3
+                            },
+                            1440:{
+                                slidesPerView:4
+                            }
+
+                        }}
                         onSwiper={(swiper) => setSwiper(swiper)}
                         className="listSwiper"
                     >
