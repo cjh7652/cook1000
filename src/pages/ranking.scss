@@ -2,7 +2,7 @@
 .rank{
     width: 100%;
     max-width: 1440px;
-    margin: 50px auto;
+    margin: 50px auto 150px;
     padding: 0 20px;
     h2{
         margin-bottom: 30px;
@@ -33,7 +33,9 @@
                     margin-bottom: 20px;
                 }
             }
-            img{}
+            img{
+                width: 180px;
+            }
         }
     }
     @media  screen and (max-width: 1440px) {

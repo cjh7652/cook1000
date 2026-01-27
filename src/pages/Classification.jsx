@@ -5,18 +5,24 @@ import { Link } from 'react-router-dom';
 import './classification.scss'
 
 const Classification = () => {
-    const {data,isloading} = useContext(DataContext);
+    const {data,isloading, search} = useContext(DataContext);
     const [category, setCategory] = useState("전체");
     const [visibleCount, setVisibleCount]= useState(8);
    /*  const {id} = useParams(); */
-    const categorys=["전체", "찌기", "끓이기", "굽기", "기타"]
+    const categorys=["전체", "찌기", "끓이기", "굽기","튀기기", "볶기", "기타"]
 
-     const filterData=category==="전체" ? data : data.filter(item => item.RCP_WAY2 === category);
+    const filterData = data
+            .filter(item => category === "전체" ? true : item.RCP_WAY2 === category)
+            .filter(item =>
+                item.RCP_NM
+                ?.includes((search || "").trim())
+            );
 
-     const clickCategory= (tab) => {
+    console.log("검색어:", search);
+    const clickCategory= (tab) => {
         setCategory(tab)
         setVisibleCount(8)
-     }
+    }
     return (
        <div className='classification'>
             <div className="listTab">

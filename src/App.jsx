@@ -19,11 +19,12 @@ function App() {
   const API_KEY=import.meta.env.VITE_API_KEY;
   const [isloading, setIsLoading] = useState(true);
   const [data, setData]=useState([])
+  const [search, setSearch]=useState("")
 
 
   const getDB=async () => {
     try{
-      const {data} = await axios.get(`https://openapi.foodsafetykorea.go.kr/api/d1d505e5857e48eb9a21/COOKRCP01/json/1/50`);
+      const {data} = await axios.get(`https://openapi.foodsafetykorea.go.kr/api/${API_KEY}/COOKRCP01/json/1/1000`);
       setData(data.COOKRCP01.row)
       console.log(data);
     }catch(error){
@@ -38,7 +39,7 @@ function App() {
 
   return (
     <div>
-        <DataContext.Provider value={{data, isloading}}>
+        <DataContext.Provider value={{data, isloading, setSearch, search}}>
           <Header />
           <Nav />
           <Routes>
